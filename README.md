@@ -71,4 +71,4 @@ reply, sent, red = ask(FakeModel(), text)   # 가림 → 모델 → 되돌리기
 
 ## 라이선스
 
-[MIT](LICENSE). 문의: contact@fieldonelab.com · https://fieldonelab.com
+[MIT](LICENSE)(적용 범위 안내: [NOTICE](NOTICE)). 문의: contact@fieldonelab.com · https://fieldonelab.com
