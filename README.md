@@ -1,8 +1,21 @@
 # local-llm-redaction-demo (`krredact`)
 
+[![test](https://github.com/fieldonelab/local-llm-redaction-demo/actions/workflows/test.yml/badge.svg)](https://github.com/fieldonelab/local-llm-redaction-demo/actions/workflows/test.yml)
+[![license: MIT](https://img.shields.io/badge/code-MIT-blue.svg)](LICENSE)
+
 로컬 LLM(Ollama)에 글을 보내기 전에 **한국어 개인정보를 가리고**, 답변의 표지를 **되돌리는** 데모입니다. 의존 라이브러리 없이(표준 라이브러리만) 동작하고, **Ollama 없이도 가짜 모델로 전체 흐름을 돌려 볼 수 있습니다.**
 
 > 필드원랩이 직접 만든 **견본**입니다. 시험·예제의 번호는 모두 **검증식만 맞춘 가짜 생성값**이며 특정인과 무관합니다.
+
+![원문(왼쪽)과 모델이 받는 글(오른쪽): 개인정보만 표지로 바뀜 — 모든 값은 가짜](docs/redaction-flow.png)
+
+**3줄로 재현**
+
+```sh
+pip install -e ".[dev]"
+pytest -q --cov=krredact   # 시험 + 커버리지
+python examples/demo_fake_model.py   # Ollama 없이 전체 흐름
+```
 
 ```
  글 ──► detect(찾기) ──► redact(표지로 바꾸기) ──► [모델] ──► restore(표지→원문) ──► 답변

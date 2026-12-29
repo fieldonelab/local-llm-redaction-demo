@@ -16,4 +16,6 @@ jobs:
         with:
           python-version: ${{ matrix.python }}
       - run: pip install -e ".[dev]"
-      - run: pytest -q
+      - run: pytest -q --cov=krredact --cov-report=term-missing
+      - name: Coverage summary
+        run: python -m coverage report --format=markdown >> "$GITHUB_STEP_SUMMARY"
