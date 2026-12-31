@@ -1,3 +1,5 @@
+[English](README.en.md) | [한국어](README.md)
+
 # local-llm-redaction-demo (`krredact`)
 
 [![test](https://github.com/fieldonelab/local-llm-redaction-demo/actions/workflows/test.yml/badge.svg)](https://github.com/fieldonelab/local-llm-redaction-demo/actions/workflows/test.yml)
@@ -85,3 +87,5 @@ reply, sent, red = ask(FakeModel(), text)   # 가림 → 모델 → 되돌리기
 ## 라이선스
 
 [MIT](LICENSE)(적용 범위 안내: [NOTICE](NOTICE)). 문의: contact@fieldonelab.com · https://fieldonelab.com
+
+한국어 README를 고치면 README.en.md도 함께 고칩니다.
